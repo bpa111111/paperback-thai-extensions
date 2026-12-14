@@ -1,0 +1,26 @@
+{
+  "name": "paperback-thai-extensions",
+  "version": "1.0.0",
+  "repositoryName": "Thai Extensions (Keiyoushi Port - 0.8)",
+  "description": "Thai manga extensions ported from keiyoushi/extensions-source for Paperback 0.8",
+  "main": "lib/index.js",
+  "scripts": {
+    "bundle": "npx paperback bundle",
+    "serve": "npx paperback serve",
+    "typecheck": "npx tsc --noEmit",
+    "test": "npx tsc && node tests/verify.mjs"
+  },
+  "author": "ibk",
+  "license": "GPL-3.0-or-later",
+  "devDependencies": {
+    "@types/crypto-js": "^4.2.2",
+    "@types/node": "^20.11.0",
+    "typescript": "~4.9.5"
+  },
+  "dependencies": {
+    "@paperback/toolchain": "0.8.7",
+    "@paperback/types": "0.8.7",
+    "cheerio": "1.0.0-rc.12",
+    "crypto-js": "^4.2.0"
+  }
+}
